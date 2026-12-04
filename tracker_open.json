@@ -1,8 +1,39 @@
 {
   "_meta": {
-    "updated_at": "2026-12-03T06:28:27Z",
-    "last_session": "2026-12-02",
+    "updated_at": "2026-12-04T14:27:54Z",
+    "last_session": "2026-12-03",
     "version": 1
   },
-  "positions": []
+  "positions": [
+    {
+      "id": 50,
+      "ticker": "CCTG",
+      "scan_date": "2026-12-03",
+      "entry_price": 12.31,
+      "gap_pct": 58.04,
+      "vol_ratio": 193.92,
+      "magna_score": 52,
+      "strategy_type": "EP",
+      "ep_type": "STORY/NEGLECTED",
+      "oneil_score": 0,
+      "oneil_grade": "",
+      "oneil_setup": "",
+      "entry_window": "PRIME",
+      "stop_price": 7.12,
+      "stop_pct": 42.2,
+      "prev_close": 5.0,
+      "catalyst": "—",
+      "thesis": "",
+      "sector": "Industrials",
+      "float_m": 0.0,
+      "status": "OPEN",
+      "current_price": 12.31,
+      "max_price": 12.31,
+      "min_price": 12.31,
+      "last_updated": "2026-12-03",
+      "return_pct": 0.0,
+      "hold_days": 1,
+      "kb_saved": 0
+    }
+  ]
 }
