@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-08T17:48:21Z",
-    "last_session": "2026-12-07",
+    "updated_at": "2026-12-09T20:07:18Z",
+    "last_session": "2026-12-08",
     "version": 1
   },
   "positions": [
@@ -27,12 +27,12 @@
       "sector": "Industrials",
       "float_m": 0.0,
       "status": "OPEN",
-      "current_price": 14.31,
+      "current_price": 11.94,
       "max_price": 14.31,
-      "min_price": 12.15,
-      "last_updated": "2026-12-07",
-      "return_pct": 16.25,
-      "hold_days": 5,
+      "min_price": 11.94,
+      "last_updated": "2026-12-08",
+      "return_pct": -3.01,
+      "hold_days": 6,
       "kb_saved": 0
     }
   ]
