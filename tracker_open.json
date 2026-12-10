@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "updated_at": "2026-12-09T20:07:18Z",
-    "last_session": "2026-12-08",
+    "updated_at": "2026-12-10T22:05:51Z",
+    "last_session": "2026-12-09",
     "version": 1
   },
   "positions": [
@@ -27,12 +27,42 @@
       "sector": "Industrials",
       "float_m": 0.0,
       "status": "OPEN",
-      "current_price": 11.94,
+      "current_price": 12.0,
       "max_price": 14.31,
       "min_price": 11.94,
-      "last_updated": "2026-12-08",
-      "return_pct": -3.01,
-      "hold_days": 6,
+      "last_updated": "2026-12-09",
+      "return_pct": -2.52,
+      "hold_days": 7,
+      "kb_saved": 0
+    },
+    {
+      "id": 51,
+      "ticker": "MBX",
+      "scan_date": "2026-12-09",
+      "entry_price": 80.38,
+      "gap_pct": 39.82,
+      "vol_ratio": 10.54,
+      "magna_score": 53,
+      "strategy_type": "EP",
+      "ep_type": "STORY/NEGLECTED",
+      "oneil_score": 0,
+      "oneil_grade": "",
+      "oneil_setup": "",
+      "entry_window": "PRIME",
+      "stop_price": 63.16,
+      "stop_pct": 21.4,
+      "prev_close": 48.99,
+      "catalyst": "—",
+      "thesis": "",
+      "sector": "Healthcare",
+      "float_m": 0.0,
+      "status": "OPEN",
+      "current_price": 80.38,
+      "max_price": 80.38,
+      "min_price": 80.38,
+      "last_updated": "2026-12-09",
+      "return_pct": 0.0,
+      "hold_days": 1,
       "kb_saved": 0
     }
   ]
