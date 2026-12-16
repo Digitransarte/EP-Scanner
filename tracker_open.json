@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated_at": "2026-12-15T00:49:45Z",
+    "updated_at": "2026-12-16T01:59:26Z",
     "last_session": "2026-12-15",
     "version": 1
   },
@@ -27,12 +27,12 @@
       "sector": "Industrials",
       "float_m": 0.0,
       "status": "OPEN",
-      "current_price": 13.295,
+      "current_price": 11.7,
       "max_price": 14.31,
-      "min_price": 11.94,
-      "last_updated": "2026-12-10",
-      "return_pct": 8.0,
-      "hold_days": 8,
+      "min_price": 11.7,
+      "last_updated": "2026-12-15",
+      "return_pct": -4.96,
+      "hold_days": 13,
       "kb_saved": 0
     },
     {
@@ -57,12 +57,12 @@
       "sector": "Healthcare",
       "float_m": 0.0,
       "status": "OPEN",
-      "current_price": 82.95,
+      "current_price": 82.84,
       "max_price": 82.95,
       "min_price": 80.38,
-      "last_updated": "2026-12-10",
-      "return_pct": 3.2,
-      "hold_days": 2,
+      "last_updated": "2026-12-15",
+      "return_pct": 3.06,
+      "hold_days": 7,
       "kb_saved": 0
     }
   ]
