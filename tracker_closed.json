@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "updated_at": "2026-12-29T14:40:50Z",
+    "updated_at": "2026-12-30T13:47:53Z",
     "version": 1
   },
   "positions": [
@@ -1650,6 +1650,39 @@
       "exit_price": 11.99,
       "exit_date": "2026-12-23",
       "return_pct": -2.6,
+      "hold_days": 21,
+      "exit_reason": "EXPIRED_20D",
+      "kb_saved": 0
+    },
+    {
+      "id": 51,
+      "ticker": "MBX",
+      "scan_date": "2026-12-09",
+      "entry_price": 80.38,
+      "gap_pct": 39.82,
+      "vol_ratio": 10.54,
+      "magna_score": 53,
+      "strategy_type": "EP",
+      "ep_type": "STORY/NEGLECTED",
+      "oneil_score": 0,
+      "oneil_grade": "",
+      "oneil_setup": "",
+      "entry_window": "PRIME",
+      "stop_price": 63.16,
+      "stop_pct": 21.4,
+      "prev_close": 48.99,
+      "catalyst": "—",
+      "thesis": "",
+      "sector": "Healthcare",
+      "float_m": 0.0,
+      "status": "LOSS",
+      "current_price": 67.31,
+      "max_price": 83.49,
+      "min_price": 67.31,
+      "last_updated": "2026-12-29",
+      "exit_price": 67.31,
+      "exit_date": "2026-12-29",
+      "return_pct": -16.26,
       "hold_days": 21,
       "exit_reason": "EXPIRED_20D",
       "kb_saved": 0
